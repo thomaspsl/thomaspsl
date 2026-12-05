@@ -11,7 +11,7 @@
   _I’m a Full-Stack Developer <img src="/assets/images/Graduation Cap.webp" width="25" style="max-width: 100%;" />_<br>
   _Recently graduated with a Master’s degree in Web Development._
 
-  <a href="https://open.spotify.com/user/7cepwxzhqd643r8dbh1kmqlo3"><img align="right" width="289" src="https://spotify-recently-played-readme.vercel.app/api?user=7cepwxzhqd643r8dbh1kmqlo3&count=5"/></a>
+  <a href="https://open.spotify.com/user/7cepwxzhqd643r8dbh1kmqlo3"><img align="right" width="290" src="https://spotify-recently-played-readme.vercel.app/api?user=7cepwxzhqd643r8dbh1kmqlo3&count=5"/></a>
 
 </div>
 
@@ -21,7 +21,7 @@
   <img src="/assets/images/Books.webp" width="15" style="max-width: 100%;" /> **Fullstack Enthusiast** - APIs, databases, UIs… I build end to end<br>
   <img src="/assets/images/Briefcase.webp" width="15" style="max-width: 100%;" /> **Fluent** - JS, SQL, Docker… and also French, English, and Spanish
 
-  <a href="https://github.com/thomaspsl"><img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thomaspsl&include_all_commits=true&count_private=true&layout=compact&bg_color=151B23&border_color=30363d&title_color=ffffff&text_color=c9d1d9&border_radius=8"/></a>
+  <a href="https://github.com/thomaspsl"><img height="158" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thomaspsl&include_all_commits=true&count_private=true&layout=compact&bg_color=151B23&border_color=30363d&title_color=ffffff&text_color=c9d1d9&border_radius=8"/></a>
 
   <details>
     <summary>⚙️ More statistics - <a href="https://github.com/thomaspsl"><img valign="sub" src="https://komarev.com/ghpvc/?username=thomaspsl&color=blueviolet&style=flat-rounded&label=Profile+views"/></a></summary>
