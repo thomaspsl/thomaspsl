@@ -7,6 +7,7 @@
   [![Instagram](https://img.shields.io/badge/Instagram-EE0E81.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/thomaspssl)
   [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/thomaspsl)
   [![Twitter](https://img.shields.io/badge/Twitter-24A4F3.svg?logo=X&logoColor=white)](https://www.x.com/thomaspssl)
+  <a href="https://github.com/thomaspsl"><img src="https://komarev.com/ghpvc/?username=thomaspsl&color=blueviolet&style=flat-rounded&label=Profile+views"/></a>
 
   _I’m a Full-Stack Developer <img src="/assets/images/Graduation Cap.webp" width="25" style="max-width: 100%;" />_<br>
   _Recently graduated with a Master’s degree in Web Development._
@@ -25,15 +26,6 @@
 
   <a href="https://github.com/thomaspsl"><img height="115" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thomaspsl&include_all_commits=true&count_private=true&layout=compact&bg_color=151B23&border_color=30363d&title_color=ffffff&text_color=c9d1d9&border_radius=8"/></a>
   <a href="https://github.com/thomaspsl"><img height="115" src="https://streak-stats.demolab.com?user=thomaspsl&theme=dark&background=151B23&border=30363d&stroke=30363d&border_radius=8" /></a>
-
-  <details>
-    <summary>⚙️ More statistics - <a href="https://github.com/thomaspsl"><img valign="sub" src="https://komarev.com/ghpvc/?username=thomaspsl&color=blueviolet&style=flat-rounded&label=Profile+views"/></a></summary>
-    <br>
-    <div align="center">
-      <a href="https://github.com/thomaspsl"><img height="150" src="https://streak-stats.demolab.com?user=thomaspsl&theme=dark&hide_border=true&background=212121" /></a>
-      <a href="https://github.com/thomaspsl"><img height="150" src="https://github-stats-extended.vercel.app/api?username=thomaspsl&theme=dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=212121"/></a>
-    </div>
-  </details>
  
 </div>
 
