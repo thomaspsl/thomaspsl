@@ -2,7 +2,7 @@
 
   <a href="https://open.spotify.com/user/7cepwxzhqd643r8dbh1kmqlo3"><img align="right" width="290" src="https://spotify-github-profile.kittinanx.com/api/view?uid=7cepwxzhqd643r8dbh1kmqlo3&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=false"/></a>
 
-  ### ¡Hola! I am <img src="/assets/images/Magic Wand.webp" width="25" style="max-width: 100%;" /><a href="https://www.thomaspsl.fr"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=36&duration=1&pause=999999&color=58A6FF&vCenter=true&width=250&height=45&lines=PEISSEL+Thomas" alt="PEISSEL Thomas" align="absmiddle" /></a>
+  ### ¡Hola! I am <img src="/assets/images/Magic Wand.webp" width="25" style="max-width: 100%;" /><a href="https://www.thomaspsl.fr"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=26&duration=1&pause=999999&color=58A6FF&vCenter=true&width=180&height=35&lines=PEISSEL+Thomas" alt="PEISSEL Thomas" align="absmiddle" /></a>
   
 
  
