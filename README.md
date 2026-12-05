@@ -11,7 +11,7 @@
   _I’m a Full-Stack Developer <img src="/assets/images/Graduation Cap.webp" width="25" style="max-width: 100%;" />_<br>
   _Recently graduated with a Master’s degree in Web Development._
 
-  <a href="https://open.spotify.com/user/7cepwxzhqd643r8dbh1kmqlo3"><img align="right" width="290" src="https://spotify-recently-played-readme.vercel.app/api?user=7cepwxzhqd643r8dbh1kmqlo3&count=5"/></a>
+  <a href="https://open.spotify.com/user/7cepwxzhqd643r8dbh1kmqlo3"><img align="right" width="289" src="https://spotify-recently-played-readme.vercel.app/api?user=7cepwxzhqd643r8dbh1kmqlo3&count=5"/></a>
 
 </div>
 
