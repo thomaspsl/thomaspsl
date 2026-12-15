@@ -42,7 +42,7 @@
   <a href="https://github.com/thomaspsl"><img align="right" height="50" src="https://skillicons.dev/icons?i=windows,linux,redhat,ubuntu,debian"/></a>
 
   ### DevOps
- 
-  <a href="https://github.com/thomaspsl"><img height="50" src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,npm,prisma,postman,figma,cloudflare,githubactions,docker"/></a>
+
+ <div align="center"><a href="https://github.com/thomaspsl"><img height="50" src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,npm,prisma,postman,figma,cloudflare,githubactions,docker"/></a></div>
  
 </div>
