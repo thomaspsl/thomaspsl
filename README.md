@@ -4,11 +4,8 @@
 
   ### ¡Hola! I am <img src="/assets/images/Magic Wand.webp" width="25" style="max-width: 100%;" /><a href="https://www.thomaspsl.fr"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=700&size=26&duration=1&pause=999999&color=58A6FF&vCenter=true&width=180&height=35&lines=PEISSEL+Thomas" alt="PEISSEL Thomas" align="absmiddle" /></a>
   
-
- 
-  [![Instagram](https://img.shields.io/badge/Instagram-EE0E81.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/thomaspssl)
+  [![Discord](https://img.shields.io/badge/Discord-5765F2.svg?logo=Discord&logoColor=white)](https://discord.com/users/264746272353681408)
   [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/thomaspsl)
-  [![Twitter](https://img.shields.io/badge/Twitter-24A4F3.svg?logo=X&logoColor=white)](https://www.x.com/thomaspssl)
   [![Github](https://komarev.com/ghpvc/?username=thomaspsl&color=blueviolet&style=flat-rounded&label=Profile+views)](https://github.com/thomaspsl)
 
   _I’m a Full-Stack Developer <img src="/assets/images/Graduation Cap.webp" width="25" style="max-width: 100%;" />_<br>
